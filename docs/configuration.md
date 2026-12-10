@@ -41,5 +41,5 @@ allow-from=127.0.0.0/8, 10.0.0.0/8, 192.168.0.0/16, ::1/128
 `recursor.d/forward.conf`, e.g. to send a local zone to your authoritative server:
 
 ```ini
-forward-zones=home.example.org=10.0.3.100;10.0.3.101
+forward-zones=home.example.org=192.168.1.100;192.168.1.101
 ```
