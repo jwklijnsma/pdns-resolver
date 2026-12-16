@@ -1,6 +1,6 @@
 # pdns-resolver
 
-A PowerDNS Recursor container image (Ubuntu 24.04) listening on port 5253, rebuilt every night.
+A PowerDNS Recursor container image (Ubuntu 26.04) listening on port 5253, rebuilt every night.
 
 ```bash
 docker run -d -p 5253:5253/udp -p 5253:5253/tcp ghcr.io/jwklijnsma/pdns-resolver:main
